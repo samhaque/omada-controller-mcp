@@ -39,7 +39,12 @@ def test_session_client_builds() -> None:
     # The generated client wraps httpx2, so a missing or renamed dependency shows up here.
     from omada_auth.auth import OmadaSession
 
-    session = OmadaSession(base_url="https://controller.invalid:8043", verify_ssl=False)
+    session = OmadaSession(
+        base_url="https://controller.invalid:8043",
+        client_id="id",
+        client_secret="secret",
+        verify_ssl=False,
+    )
     session._token = "t"
     session._token_expires_at = float("inf")
     with session.client() as client:

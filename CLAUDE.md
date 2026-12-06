@@ -12,6 +12,8 @@
 - The operation catalog is built from the controller's live OpenAPI spec at startup, falling back to the bundled `openapi/controller-spec.json` only if the controller is unreachable.
 - Read-only by default: `catalog.classify` decides read vs write (fails closed), `call_operation` refuses writes, `call_write_operation` is registered only with `OMADA_MCP_ALLOW_WRITES=true`. Never log argument values, only keys (bodies carry secrets).
 - `server.py` reads no env at import. Config goes through `load_config()`/`build_server(cfg)`, so tests build servers from a `Config`.
+- HTTP guards live in `http_run_kwargs`: FastMCP's `auto` mode skips Origin/Host checks on non-loopback connections, so an explicit empty `allowed_origins` list forces the Origin check (spec MUST). `tests/test_server.py` covers it.
+- The SDK generator is pinned in `scripts/regenerate.sh` and configured by `openapi/generator-config.yml`. The generated client uses `httpx2`. `tests/test_sdk.py` imports every generated module.
 - `.venv-docker` (built by `scripts/build_venv_for_docker.sh`) is always linux/amd64, even when built on macOS. Don't confuse it with the native `.venv` used for local dev.
 
 ## Environment

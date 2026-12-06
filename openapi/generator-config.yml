@@ -1,0 +1,7 @@
+# The spec has two schemas whose names differ only by case ("AP" vs "Ap"). Both
+# generate the class ClientLockToApSetting in one module, which breaks
+# `import omada_client.models`. Rename the second one.
+class_overrides:
+  ClientLockToApSetting:
+    class_name: ClientLockToApSettingDup
+    module_name: client_lock_to_ap_setting_dup

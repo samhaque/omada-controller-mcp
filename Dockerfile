@@ -1,6 +1,7 @@
 # syntax=docker/dockerfile:1
 # No installs here, run scripts/build_venv_for_docker.sh first.
-FROM --platform=linux/amd64 python:3.14.7-slim
+# python:3.14.10-slim, pinned by digest so a moved tag cannot change the image.
+FROM --platform=linux/amd64 python:3.14.10-slim@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604
 
 RUN groupadd --system omada && useradd --system --gid omada --home /app omada
 RUN rm -rf /usr/local/lib/python3.14/site-packages/pip*
@@ -17,6 +18,10 @@ ENV PYTHONPATH=/app/site-packages \
 
 USER omada
 EXPOSE 8000
+
+# TCP connect only: /mcp needs the bearer token, so an HTTP probe would 401.
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
+  CMD ["python", "-c", "import socket; socket.create_connection(('127.0.0.1', 8000), 3).close()"]
 
 # OMADA_BASE_URL, OMADA_CLIENT_ID, OMADA_CLIENT_SECRET set at runtime.
 CMD ["python", "-m", "omada_mcp"]

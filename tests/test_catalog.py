@@ -170,9 +170,12 @@ def test_build_catalog_resolves_circular_ref_without_recursing_forever() -> None
     )
 
 
-def test_build_catalog_non_json_body_has_no_schema() -> None:
+def test_build_catalog_multipart_body_is_flagged() -> None:
     catalog = cat.build_catalog(FAKE_SPEC, "test")
-    assert catalog.operations["uploadFirmware"].request_body_schema is None
+    op = catalog.operations["uploadFirmware"]
+    assert op.body_content_type == "multipart/form-data"
+    assert op.request_body_schema == {"type": "string"}
+    assert catalog.operations["patchClient"].body_content_type == "application/json"
 
 
 def test_search_ranks_operation_id_match_first() -> None:

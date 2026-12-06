@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -757,21 +756,15 @@ class ESDetailVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.device_location_detail_vo import (
-            DeviceLocationDetailVO,
-        )
-        from ..models.device_replace_setting_vo import (
-            DeviceReplaceSettingVO,
-        )
+        from ..models.device_location_detail_vo import DeviceLocationDetailVO
+        from ..models.device_replace_setting_vo import DeviceReplaceSettingVO
         from ..models.ip_setting_vo import IpSettingVO
         from ..models.osw_dev_cap_vo import OswDevCapVO
         from ..models.osw_device_misc_vo import OswDeviceMiscVO
         from ..models.osw_downlink_vo import OswDownlinkVO
         from ..models.osw_lag_vo import OswLagVO
         from ..models.osw_lan_multicast_vo import OswLanMulticastVO
-        from ..models.osw_port_alert_status_vo import (
-            OswPortAlertStatusVO,
-        )
+        from ..models.osw_port_alert_status_vo import OswPortAlertStatusVO
         from ..models.osw_port_vo import OswPortVO
         from ..models.osw_uplink_vo import OswUplinkVO
 

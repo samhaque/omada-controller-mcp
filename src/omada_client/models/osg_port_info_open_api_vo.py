@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -77,9 +76,7 @@ class OsgPortInfoOpenApiVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.wan_lan_port_setting_open_api_vo import (
-            WanLanPortSettingOpenApiVO,
-        )
+        from ..models.wan_lan_port_setting_open_api_vo import WanLanPortSettingOpenApiVO
 
         d = dict(src_dict)
         real_osg_model = d.pop("realOsgModel", UNSET)

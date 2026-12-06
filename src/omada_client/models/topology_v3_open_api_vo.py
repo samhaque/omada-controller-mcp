@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -73,12 +72,8 @@ class TopologyV3OpenApiVO:
         from ..models.topology_open_api_health_status_vo import (
             TopologyOpenApiHealthStatusVO,
         )
-        from ..models.topology_open_api_status_vo import (
-            TopologyOpenApiStatusVO,
-        )
-        from ..models.topology_v3_open_api_node_vo import (
-            TopologyV3OpenApiNodeVO,
-        )
+        from ..models.topology_open_api_status_vo import TopologyOpenApiStatusVO
+        from ..models.topology_v3_open_api_node_vo import TopologyV3OpenApiNodeVO
 
         d = dict(src_dict)
         _topology_array = d.pop("topologyArray", UNSET)

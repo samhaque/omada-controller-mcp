@@ -18,11 +18,24 @@ services:
     # image line above, uncomment this, and run ./scripts/build_venv_for_docker.sh first.
     # build: .
     ports:
-      - "8000:8000"
+      # Set OMADA_MCP_BIND=127.0.0.1 to keep the port off the LAN (e.g. behind
+      # Tailscale or a reverse proxy on this host).
+      - "${OMADA_MCP_BIND:-0.0.0.0}:8000:8000"
     environment:
       OMADA_BASE_URL: ${OMADA_BASE_URL:-https://your-controller.local:8043}
       OMADA_CLIENT_ID: ${OMADA_CLIENT_ID:?set OMADA_CLIENT_ID in .env}
       OMADA_CLIENT_SECRET: ${OMADA_CLIENT_SECRET:?set OMADA_CLIENT_SECRET in .env}
       OMADA_VERIFY_SSL: ${OMADA_VERIFY_SSL:-false}
+      # Writes (create/modify/delete/reboot) are off unless you opt in.
+      OMADA_MCP_ALLOW_WRITES: ${OMADA_MCP_ALLOW_WRITES:-false}
+      OMADA_MCP_CONFIRM_WRITES: ${OMADA_MCP_CONFIRM_WRITES:-true}
+      OMADA_MCP_AUTH_FAIL_LIMIT: ${OMADA_MCP_AUTH_FAIL_LIMIT:-10}
+      OMADA_MCP_RATE_LIMIT: ${OMADA_MCP_RATE_LIMIT:-20}
+      # Optional. Set to the names or addresses clients use to turn on Host header checks.
+      OMADA_MCP_ALLOWED_HOSTS: ${OMADA_MCP_ALLOWED_HOSTS:-}
       OMADA_MCP_AUTH_TOKEN: ${OMADA_MCP_AUTH_TOKEN:?set OMADA_MCP_AUTH_TOKEN in .env (openssl rand -hex 32) - this port is reachable from the whole LAN}
     restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true

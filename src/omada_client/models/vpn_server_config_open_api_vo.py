@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -279,12 +278,8 @@ class VpnServerConfigOpenApiVO:
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.ip_subnets_vo import IPSubnetsVO
-        from ..models.lock_setting_open_api_vo import (
-            LockSettingOpenApiVO,
-        )
-        from ..models.radius_auth_setting_open_api_vo import (
-            RadiusAuthSettingOpenApiVO,
-        )
+        from ..models.lock_setting_open_api_vo import LockSettingOpenApiVO
+        from ..models.radius_auth_setting_open_api_vo import RadiusAuthSettingOpenApiVO
         from ..models.server_wire_guard_clients_config_vo import (
             ServerWireGuardClientsConfigVO,
         )
@@ -294,9 +289,7 @@ class VpnServerConfigOpenApiVO:
         from ..models.vpn_base_auth_setting_open_api_vo import (
             VpnBaseAuthSettingOpenApiVO,
         )
-        from ..models.vpn_ip_subnets_open_api_vo import (
-            VpnIPSubnetsOpenApiVO,
-        )
+        from ..models.vpn_ip_subnets_open_api_vo import VpnIPSubnetsOpenApiVO
 
         d = dict(src_dict)
         name = d.pop("name")

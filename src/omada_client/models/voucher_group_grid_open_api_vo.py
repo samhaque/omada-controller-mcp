@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -299,18 +298,10 @@ class VoucherGroupGridOpenApiVO:
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.rate_limit_open_api_vo import RateLimitOpenApiVO
-        from ..models.simple_voucher_open_api_vo import (
-            SimpleVoucherOpenApiVO,
-        )
-        from ..models.statistics_count_open_api_vo import (
-            StatisticsCountOpenApiVO,
-        )
-        from ..models.voucher_pattern_open_api_vo import (
-            VoucherPatternOpenApiVO,
-        )
-        from ..models.voucher_schedule_open_api_vo import (
-            VoucherScheduleOpenApiVO,
-        )
+        from ..models.simple_voucher_open_api_vo import SimpleVoucherOpenApiVO
+        from ..models.statistics_count_open_api_vo import StatisticsCountOpenApiVO
+        from ..models.voucher_pattern_open_api_vo import VoucherPatternOpenApiVO
+        from ..models.voucher_schedule_open_api_vo import VoucherScheduleOpenApiVO
 
         d = dict(src_dict)
         id = d.pop("id", UNSET)

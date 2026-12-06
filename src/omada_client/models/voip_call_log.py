@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -83,9 +82,7 @@ class VoipCallLog:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.call_log_device_open_api_vo import (
-            CallLogDeviceOpenApiVO,
-        )
+        from ..models.call_log_device_open_api_vo import CallLogDeviceOpenApiVO
 
         d = dict(src_dict)
         entry_id = d.pop("entryId", UNSET)

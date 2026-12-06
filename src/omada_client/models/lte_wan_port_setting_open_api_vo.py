@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -191,9 +190,7 @@ class LteWanPortSettingOpenApiVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.dialup_setting_open_api_vo import (
-            DialupSettingOpenApiVO,
-        )
+        from ..models.dialup_setting_open_api_vo import DialupSettingOpenApiVO
 
         d = dict(src_dict)
         port_uu_id = d.pop("portUuId")

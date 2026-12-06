@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -78,9 +77,7 @@ class OpenApiQueryDataV2VO:
         from ..models.open_api_query_data_v2vo_filters import (
             OpenApiQueryDataV2VOFilters,
         )
-        from ..models.open_api_query_data_v2vo_sorts import (
-            OpenApiQueryDataV2VOSorts,
-        )
+        from ..models.open_api_query_data_v2vo_sorts import OpenApiQueryDataV2VOSorts
 
         d = dict(src_dict)
         page = d.pop("page")

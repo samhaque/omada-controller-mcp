@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -82,13 +81,9 @@ class VlanNetworkAffectingStackDetailVO:
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.osw_client_vo import OswClientVO
-        from ..models.osw_port_and_lag_network_vo import (
-            OswPortAndLagNetworkVO,
-        )
+        from ..models.osw_port_and_lag_network_vo import OswPortAndLagNetworkVO
         from ..models.osw_stack_detail_vo import OswStackDetailVO
-        from ..models.osw_stack_member_lag_vo import (
-            OswStackMemberLagVO,
-        )
+        from ..models.osw_stack_member_lag_vo import OswStackMemberLagVO
 
         d = dict(src_dict)
         _affected_ports = d.pop("affectedPorts", UNSET)

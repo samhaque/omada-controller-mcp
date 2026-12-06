@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -161,43 +160,27 @@ class SiteTemplateSettingOpenApiVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.advanced_feature_open_api_vo import (
-            AdvancedFeatureOpenApiVO,
-        )
+        from ..models.advanced_feature_open_api_vo import AdvancedFeatureOpenApiVO
         from ..models.airtime_fairness_setting_open_api_vo import (
             AirtimeFairnessSettingOpenApiVO,
         )
         from ..models.band_steering_multi_band_open_api_vo import (
             BandSteeringMultiBandOpenApiVO,
         )
-        from ..models.band_steering_open_api_vo import (
-            BandSteeringOpenApiVO,
-        )
-        from ..models.beacon_control_open_api_vo import (
-            BeaconControlOpenApiVO,
-        )
+        from ..models.band_steering_open_api_vo import BandSteeringOpenApiVO
+        from ..models.beacon_control_open_api_vo import BeaconControlOpenApiVO
         from ..models.new_channel_limit_setting_open_api_vo import (
             NewChannelLimitSettingOpenApiVO,
         )
         from ..models.new_mcast_rate_limit_setting_open_api_vo import (
             NewMcastRateLimitSettingOpenApiVO,
         )
-        from ..models.new_mesh_setting_open_api_vo import (
-            NewMeshSettingOpenApiVO,
-        )
-        from ..models.new_roaming_setting_open_api_vo import (
-            NewRoamingSettingOpenApiVO,
-        )
-        from ..models.remote_log_setting_open_api_vo import (
-            RemoteLogSettingOpenApiVO,
-        )
-        from ..models.site_ap_lldp_setting_open_api_vo import (
-            SiteApLldpSettingOpenApiVO,
-        )
+        from ..models.new_mesh_setting_open_api_vo import NewMeshSettingOpenApiVO
+        from ..models.new_roaming_setting_open_api_vo import NewRoamingSettingOpenApiVO
+        from ..models.remote_log_setting_open_api_vo import RemoteLogSettingOpenApiVO
+        from ..models.site_ap_lldp_setting_open_api_vo import SiteApLldpSettingOpenApiVO
         from ..models.site_led_setting import SiteLedSetting
-        from ..models.site_template_open_api_vo import (
-            SiteTemplateOpenApiVO,
-        )
+        from ..models.site_template_open_api_vo import SiteTemplateOpenApiVO
 
         d = dict(src_dict)
         _site_template = d.pop("siteTemplate", UNSET)

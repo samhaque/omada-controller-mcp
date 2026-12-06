@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -65,9 +64,7 @@ class WlanGroupGridOpenApiVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.grid_vo_wlan_group_open_api_vo import (
-            GridVOWlanGroupOpenApiVO,
-        )
+        from ..models.grid_vo_wlan_group_open_api_vo import GridVOWlanGroupOpenApiVO
 
         d = dict(src_dict)
         _grid_wlan_group = d.pop("gridWlanGroup", UNSET)

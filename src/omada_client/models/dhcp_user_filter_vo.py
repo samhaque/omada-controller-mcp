@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -87,9 +86,7 @@ class DhcpUserFilterVO:
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.batch_select_macs_vo import BatchSelectMacsVO
-        from ..models.dhcp_user_filter_vo_sorts import (
-            DhcpUserFilterVOSorts,
-        )
+        from ..models.dhcp_user_filter_vo_sorts import DhcpUserFilterVOSorts
 
         d = dict(src_dict)
         select_macs = BatchSelectMacsVO.from_dict(d.pop("selectMacs"))

@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 if TYPE_CHECKING:
     from ..models.audit_log_notification_edit_open_api_vo import (
@@ -54,9 +53,7 @@ class AuditLogNotificationSettingEditOpenApiVO:
         from ..models.audit_log_notification_edit_open_api_vo import (
             AuditLogNotificationEditOpenApiVO,
         )
-        from ..models.webhook_config_edit_open_api_vo import (
-            WebhookConfigEditOpenApiVO,
-        )
+        from ..models.webhook_config_edit_open_api_vo import WebhookConfigEditOpenApiVO
 
         d = dict(src_dict)
         webhook_config = WebhookConfigEditOpenApiVO.from_dict(d.pop("webhookConfig"))

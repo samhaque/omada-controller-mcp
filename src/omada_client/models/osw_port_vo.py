@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -749,25 +748,17 @@ class OswPortVO:
         from ..models.osw_mlag_peer_all_ports_config_info_vo import (
             OswMlagPeerAllPortsConfigInfoVO,
         )
-        from ..models.osw_port_dhcp_l2_relay_vo import (
-            OswPortDhcpL2RelayVO,
-        )
-        from ..models.osw_port_oui_based_vlan_vo import (
-            OswPortOuiBasedVlanVO,
-        )
+        from ..models.osw_port_dhcp_l2_relay_vo import OswPortDhcpL2RelayVO
+        from ..models.osw_port_oui_based_vlan_vo import OswPortOuiBasedVlanVO
         from ..models.osw_port_speed_cap_vo import OswPortSpeedCapVO
         from ..models.osw_port_status_vo import OswPortStatusVO
-        from ..models.osw_port_vo_tag_bridge_vlan_map import (
-            OswPortVOTagBridgeVlanMap,
-        )
+        from ..models.osw_port_vo_tag_bridge_vlan_map import OswPortVOTagBridgeVlanMap
         from ..models.osw_port_vo_untag_bridge_vlan_map import (
             OswPortVOUntagBridgeVlanMap,
         )
         from ..models.osw_stand_port_vo import OswStandPortVO
         from ..models.osw_storm_ctrl_vo import OswStormCtrlVO
-        from ..models.spanning_tree_setting_vo import (
-            SpanningTreeSettingVO,
-        )
+        from ..models.spanning_tree_setting_vo import SpanningTreeSettingVO
 
         d = dict(src_dict)
         id = d.pop("id", UNSET)

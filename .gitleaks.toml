@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "TP-Link's own login curl example in the bundled spec's description (placeholder ids), not a secret"
+paths = ['''openapi/controller-spec\.json''']

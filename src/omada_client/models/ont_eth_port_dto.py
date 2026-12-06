@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..models.ont_eth_port_dto_priority_policy import OntEthPortDTOPriorityPolicy
 from ..models.ont_eth_port_dto_qin_q import OntEthPortDTOQinQ
@@ -89,12 +88,8 @@ class OntEthPortDTO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.ont_eth_port_igmp_forward_dto import (
-            OntEthPortIGMPForwardDTO,
-        )
-        from ..models.ont_eth_port_vlan_config_dto import (
-            OntEthPortVlanConfigDTO,
-        )
+        from ..models.ont_eth_port_igmp_forward_dto import OntEthPortIGMPForwardDTO
+        from ..models.ont_eth_port_vlan_config_dto import OntEthPortVlanConfigDTO
 
         d = dict(src_dict)
         port_id = d.pop("portId")

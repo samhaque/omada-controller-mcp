@@ -2,11 +2,10 @@ from __future__ import annotations
 
 from collections.abc import Mapping
 from io import BytesIO
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import File
 
@@ -48,9 +47,7 @@ class UploadLocalUsersBody:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.hotspot_portals_open_api_vo import (
-            HotspotPortalsOpenApiVO,
-        )
+        from ..models.hotspot_portals_open_api_vo import HotspotPortalsOpenApiVO
 
         d = dict(src_dict)
         config = HotspotPortalsOpenApiVO.from_dict(d.pop("config"))

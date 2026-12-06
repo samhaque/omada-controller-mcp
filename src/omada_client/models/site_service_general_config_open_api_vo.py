@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -85,12 +84,8 @@ class SiteServiceGeneralConfigOpenApiVO:
         from ..models.portal_logout_config_open_api_vo import (
             PortalLogoutConfigOpenApiVO,
         )
-        from ..models.remember_device_setting import (
-            RememberDeviceSetting,
-        )
-        from ..models.remote_log_setting_open_api_vo import (
-            RemoteLogSettingOpenApiVO,
-        )
+        from ..models.remember_device_setting import RememberDeviceSetting
+        from ..models.remote_log_setting_open_api_vo import RemoteLogSettingOpenApiVO
         from ..models.site_led_setting import SiteLedSetting
 
         d = dict(src_dict)

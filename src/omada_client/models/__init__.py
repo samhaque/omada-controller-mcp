@@ -572,7 +572,8 @@ from .client_incident_count_request_open_api_vo import (
 )
 from .client_incident_count_result_open_api_vo import ClientIncidentCountResultOpenApiVO
 from .client_ip_setting import ClientIpSetting
-from .client_lock_to_ap_setting import ClientLockToAPSetting, ClientLockToApSetting
+from .client_lock_to_ap_setting import ClientLockToAPSetting
+from .client_lock_to_ap_setting_dup import ClientLockToApSettingDup
 from .client_macip_setting import ClientMACIPSetting
 from .client_multi_link_info import ClientMultiLinkInfo
 from .client_multifrequency_info import ClientMultifrequencyInfo
@@ -6067,7 +6068,7 @@ __all__ = (
     "ClientIncidentCountResultOpenApiVO",
     "ClientIpSetting",
     "ClientLockToAPSetting",
-    "ClientLockToApSetting",
+    "ClientLockToApSettingDup",
     "ClientMACIPSetting",
     "ClientMultiLinkInfo",
     "ClientMultifrequencyInfo",

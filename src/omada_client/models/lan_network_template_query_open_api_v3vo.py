@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -352,21 +351,13 @@ class LanNetworkTemplateQueryOpenApiV3VO:
         from ..models.dhcp_settings_template_open_api_vo import (
             DhcpSettingsTemplateOpenApiVO,
         )
-        from ..models.dhcpv_6_servers_setting import (
-            Dhcpv6ServersSetting,
-        )
+        from ..models.dhcpv_6_servers_setting import Dhcpv6ServersSetting
         from ..models.lan_network_ipv_6_config_template_open_api_vo import (
             LanNetworkIpv6ConfigTemplateOpenApiVO,
         )
-        from ..models.osw_dhcp_relay_open_api_vo import (
-            OswDhcpRelayOpenApiVO,
-        )
-        from ..models.osw_dhcp_server_open_api_vo import (
-            OswDhcpServerOpenApiVO,
-        )
-        from ..models.osw_ip_setting_brief_openapi_vo import (
-            OswIpSettingBriefOpenapiVO,
-        )
+        from ..models.osw_dhcp_relay_open_api_vo import OswDhcpRelayOpenApiVO
+        from ..models.osw_dhcp_server_open_api_vo import OswDhcpServerOpenApiVO
+        from ..models.osw_ip_setting_brief_openapi_vo import OswIpSettingBriefOpenapiVO
 
         d = dict(src_dict)
         name = d.pop("name")

@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -157,18 +156,12 @@ class AnomalyBriefCountVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.anomaly_brief_count_vo_causes import (
-            AnomalyBriefCountVOCauses,
-        )
-        from ..models.anomaly_brief_count_vo_clients import (
-            AnomalyBriefCountVOClients,
-        )
+        from ..models.anomaly_brief_count_vo_causes import AnomalyBriefCountVOCauses
+        from ..models.anomaly_brief_count_vo_clients import AnomalyBriefCountVOClients
         from ..models.anomaly_brief_count_vo_content_params import (
             AnomalyBriefCountVOContentParams,
         )
-        from ..models.anomaly_brief_count_vo_devices import (
-            AnomalyBriefCountVODevices,
-        )
+        from ..models.anomaly_brief_count_vo_devices import AnomalyBriefCountVODevices
         from ..models.anomaly_brief_count_vo_title_params import (
             AnomalyBriefCountVOTitleParams,
         )

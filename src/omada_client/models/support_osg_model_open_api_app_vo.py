@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 if TYPE_CHECKING:
     from ..models.osg_model_open_api_info_vo import OsgModelOpenApiInfoVO
@@ -42,9 +41,7 @@ class SupportOsgModelOpenApiAppVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.osg_model_open_api_info_vo import (
-            OsgModelOpenApiInfoVO,
-        )
+        from ..models.osg_model_open_api_info_vo import OsgModelOpenApiInfoVO
 
         d = dict(src_dict)
         support_models = []

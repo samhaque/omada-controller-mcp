@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -92,14 +91,10 @@ class WifiClientInfoVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.access_capacity_info_vo import (
-            AccessCapacityInfoVO,
-        )
+        from ..models.access_capacity_info_vo import AccessCapacityInfoVO
         from ..models.channel_inter_info_vo import ChannelInterInfoVO
         from ..models.channel_util_info_vo import ChannelUtilInfoVO
-        from ..models.client_access_time_info_vo import (
-            ClientAccessTimeInfoVO,
-        )
+        from ..models.client_access_time_info_vo import ClientAccessTimeInfoVO
         from ..models.rssi_info_vo import RssiInfoVO
 
         d = dict(src_dict)

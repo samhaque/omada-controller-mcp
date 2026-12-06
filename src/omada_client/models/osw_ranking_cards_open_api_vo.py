@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -92,21 +91,11 @@ class OswRankingCardsOpenApiVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.active_osw_health_open_api_vo import (
-            ActiveOswHealthOpenApiVO,
-        )
-        from ..models.top_cpu_usage_health_open_api_vo import (
-            TopCpuUsageHealthOpenApiVO,
-        )
-        from ..models.top_mem_usage_health_open_api_vo import (
-            TopMemUsageHealthOpenApiVO,
-        )
-        from ..models.top_osw_error_packet_open_api_vo import (
-            TopOswErrorPacketOpenApiVO,
-        )
-        from ..models.top_osw_packet_loss_open_api_vo import (
-            TopOswPacketLossOpenApiVO,
-        )
+        from ..models.active_osw_health_open_api_vo import ActiveOswHealthOpenApiVO
+        from ..models.top_cpu_usage_health_open_api_vo import TopCpuUsageHealthOpenApiVO
+        from ..models.top_mem_usage_health_open_api_vo import TopMemUsageHealthOpenApiVO
+        from ..models.top_osw_error_packet_open_api_vo import TopOswErrorPacketOpenApiVO
+        from ..models.top_osw_packet_loss_open_api_vo import TopOswPacketLossOpenApiVO
 
         d = dict(src_dict)
         _top_active_switches = d.pop("topActiveSwitches", UNSET)

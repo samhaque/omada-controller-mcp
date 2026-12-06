@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -84,9 +83,7 @@ class LanNetworkIpv6ConfigTemplateOpenApiVO:
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.dhcpv_6_setting import Dhcpv6Setting
         from ..models.ra_setting import RaSetting
-        from ..models.slaac_template_open_api_vo import (
-            SlaacTemplateOpenApiVO,
-        )
+        from ..models.slaac_template_open_api_vo import SlaacTemplateOpenApiVO
 
         d = dict(src_dict)
         proto = d.pop("proto")

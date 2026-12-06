@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -75,9 +74,7 @@ class OswMlagDataVODeviceInfo:
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.device_info import DeviceInfo
-        from ..models.osw_mlag_member_port_vo import (
-            OswMlagMemberPortVO,
-        )
+        from ..models.osw_mlag_member_port_vo import OswMlagMemberPortVO
 
         d = dict(src_dict)
         mlag_id = d.pop("mlagId", UNSET)

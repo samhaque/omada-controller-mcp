@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -394,9 +393,7 @@ class OswPortSettingVO:
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.osw_band_ctrl_vo import OswBandCtrlVO
         from ..models.osw_lag_basic_vo import OswLagBasicVO
-        from ..models.osw_port_dhcp_l2_relay_vo import (
-            OswPortDhcpL2RelayVO,
-        )
+        from ..models.osw_port_dhcp_l2_relay_vo import OswPortDhcpL2RelayVO
         from ..models.osw_port_setting_vo_tag_bridge_vlan_map import (
             OswPortSettingVOTagBridgeVlanMap,
         )
@@ -404,9 +401,7 @@ class OswPortSettingVO:
             OswPortSettingVOUntagBridgeVlanMap,
         )
         from ..models.osw_storm_ctrl_vo import OswStormCtrlVO
-        from ..models.spanning_tree_setting_vo import (
-            SpanningTreeSettingVO,
-        )
+        from ..models.spanning_tree_setting_vo import SpanningTreeSettingVO
 
         d = dict(src_dict)
         name = d.pop("name", UNSET)

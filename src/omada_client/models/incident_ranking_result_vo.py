@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -81,18 +80,10 @@ class IncidentRankingResultVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.incident_ranking_band_item_vo import (
-            IncidentRankingBandItemVO,
-        )
-        from ..models.incident_ranking_client_item_vo import (
-            IncidentRankingClientItemVO,
-        )
-        from ..models.incident_ranking_device_item_vo import (
-            IncidentRankingDeviceItemVO,
-        )
-        from ..models.incident_ranking_ssid_item_vo import (
-            IncidentRankingSsidItemVO,
-        )
+        from ..models.incident_ranking_band_item_vo import IncidentRankingBandItemVO
+        from ..models.incident_ranking_client_item_vo import IncidentRankingClientItemVO
+        from ..models.incident_ranking_device_item_vo import IncidentRankingDeviceItemVO
+        from ..models.incident_ranking_ssid_item_vo import IncidentRankingSsidItemVO
 
         d = dict(src_dict)
         _client_list = d.pop("clientList", UNSET)

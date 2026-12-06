@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -67,15 +66,9 @@ class ClientBatchSetting:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.client_batch_ip_setting import (
-            ClientBatchIPSetting,
-        )
-        from ..models.client_lock_to_ap_setting import (
-            ClientLockToAPSetting,
-        )
-        from ..models.client_rate_limit_setting import (
-            ClientRateLimitSetting,
-        )
+        from ..models.client_batch_ip_setting import ClientBatchIPSetting
+        from ..models.client_lock_to_ap_setting import ClientLockToAPSetting
+        from ..models.client_rate_limit_setting import ClientRateLimitSetting
 
         d = dict(src_dict)
         mac_list = cast(list[str], d.pop("macList", UNSET))

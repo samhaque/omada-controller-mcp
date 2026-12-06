@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -59,9 +58,7 @@ class WanSettingConfigOpenApiVO:
         from ..models.usb_lte_setting_config_open_api_vo import (
             UsbLteSettingConfigOpenApiVO,
         )
-        from ..models.wan_port_setting_open_api_vo import (
-            WanPortSettingOpenApiVO,
-        )
+        from ..models.wan_port_setting_open_api_vo import WanPortSettingOpenApiVO
 
         d = dict(src_dict)
         _wan_ports_config = d.pop("wanPortsConfig", UNSET)

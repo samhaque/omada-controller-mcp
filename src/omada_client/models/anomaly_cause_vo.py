@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -87,24 +86,12 @@ class AnomalyCauseVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.anomaly_cause_vo_advices import (
-            AnomalyCauseVOAdvices,
-        )
-        from ..models.anomaly_cause_vo_clients import (
-            AnomalyCauseVOClients,
-        )
-        from ..models.anomaly_cause_vo_content_params import (
-            AnomalyCauseVOContentParams,
-        )
-        from ..models.anomaly_cause_vo_detail import (
-            AnomalyCauseVODetail,
-        )
-        from ..models.anomaly_cause_vo_devices import (
-            AnomalyCauseVODevices,
-        )
-        from ..models.anomaly_cause_vo_title_params import (
-            AnomalyCauseVOTitleParams,
-        )
+        from ..models.anomaly_cause_vo_advices import AnomalyCauseVOAdvices
+        from ..models.anomaly_cause_vo_clients import AnomalyCauseVOClients
+        from ..models.anomaly_cause_vo_content_params import AnomalyCauseVOContentParams
+        from ..models.anomaly_cause_vo_detail import AnomalyCauseVODetail
+        from ..models.anomaly_cause_vo_devices import AnomalyCauseVODevices
+        from ..models.anomaly_cause_vo_title_params import AnomalyCauseVOTitleParams
 
         d = dict(src_dict)
         _title_params = d.pop("titleParams", UNSET)

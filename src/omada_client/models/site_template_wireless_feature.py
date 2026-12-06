@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -114,22 +113,14 @@ class SiteTemplateWirelessFeature:
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.advanced_feature_vo import AdvancedFeatureVO
-        from ..models.airtime_fairness_setting_vo import (
-            AirtimeFairnessSettingVO,
-        )
-        from ..models.band_steering_multi_band_vo import (
-            BandSteeringMultiBandVO,
-        )
+        from ..models.airtime_fairness_setting_vo import AirtimeFairnessSettingVO
+        from ..models.band_steering_multi_band_vo import BandSteeringMultiBandVO
         from ..models.band_steering_vo import BandSteeringVO
         from ..models.beacon_control_vo import BeaconControlVO
-        from ..models.mcast_rate_limit_setting_vo import (
-            McastRateLimitSettingVO,
-        )
+        from ..models.mcast_rate_limit_setting_vo import McastRateLimitSettingVO
         from ..models.mesh_setting_vo import MeshSettingVO
         from ..models.roaming_setting_vo import RoamingSettingVO
-        from ..models.site_ap_lldp_setting_vo import (
-            SiteApLldpSettingVO,
-        )
+        from ..models.site_ap_lldp_setting_vo import SiteApLldpSettingVO
 
         d = dict(src_dict)
         _mesh = d.pop("mesh", UNSET)

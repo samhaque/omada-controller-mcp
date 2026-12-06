@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -408,13 +407,9 @@ class BatchOswPortSettingVO:
         )
         from ..models.osw_band_ctrl_vo import OswBandCtrlVO
         from ..models.osw_lag_basic_vo import OswLagBasicVO
-        from ..models.osw_port_dhcp_l2_relay_vo import (
-            OswPortDhcpL2RelayVO,
-        )
+        from ..models.osw_port_dhcp_l2_relay_vo import OswPortDhcpL2RelayVO
         from ..models.osw_storm_ctrl_vo import OswStormCtrlVO
-        from ..models.spanning_tree_setting_vo import (
-            SpanningTreeSettingVO,
-        )
+        from ..models.spanning_tree_setting_vo import SpanningTreeSettingVO
 
         d = dict(src_dict)
         port_list = cast(list[int], d.pop("portList"))

@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..models.ont_pots_port_dto_vlan_config_mode import OntPotsPortDTOVlanConfigMode
 from ..types import UNSET, Unset
@@ -54,9 +53,7 @@ class OntPotsPortDTO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.ont_port_vlan_config_item_dto import (
-            OntPortVlanConfigItemDTO,
-        )
+        from ..models.ont_port_vlan_config_item_dto import OntPortVlanConfigItemDTO
 
         d = dict(src_dict)
         vlan_config_mode = OntPotsPortDTOVlanConfigMode(d.pop("vlanConfigMode"))

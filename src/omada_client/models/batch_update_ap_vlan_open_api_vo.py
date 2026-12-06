@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -58,12 +57,8 @@ class BatchUpdateApVlanOpenApiVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.ap_mvlan_setting_open_api_vo import (
-            ApMvlanSettingOpenApiVO,
-        )
-        from ..models.ap_voip_vlan_setting_open_api_vo import (
-            ApVoipVlanSettingOpenApiVO,
-        )
+        from ..models.ap_mvlan_setting_open_api_vo import ApMvlanSettingOpenApiVO
+        from ..models.ap_voip_vlan_setting_open_api_vo import ApVoipVlanSettingOpenApiVO
 
         d = dict(src_dict)
         ap_mac_list = cast(list[str], d.pop("apMacList"))

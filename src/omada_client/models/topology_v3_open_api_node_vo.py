@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -558,9 +557,7 @@ class TopologyV3OpenApiNodeVO:
         from ..models.topology_filter_client_count_dto import (
             TopologyFilterClientCountDTO,
         )
-        from ..models.vigi_wireless_up_info_dto import (
-            VigiWirelessUpInfoDTO,
-        )
+        from ..models.vigi_wireless_up_info_dto import VigiWirelessUpInfoDTO
         from ..models.vrrp_group_dto import VrrpGroupDTO
         from ..models.vrrp_link_dto import VrrpLinkDTO
         from ..models.wan_port import WanPort

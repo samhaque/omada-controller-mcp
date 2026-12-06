@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -142,15 +141,9 @@ class VlanNetworkDeliverDataVO:
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.lan_network_vo import LanNetworkVO
-        from ..models.select_device_for_vlan_vo import (
-            SelectDeviceForVlanVO,
-        )
-        from ..models.select_port_binding_brief_vo import (
-            SelectPortBindingBriefVO,
-        )
-        from ..models.select_stack_for_vlan_vo import (
-            SelectStackForVlanVO,
-        )
+        from ..models.select_device_for_vlan_vo import SelectDeviceForVlanVO
+        from ..models.select_port_binding_brief_vo import SelectPortBindingBriefVO
+        from ..models.select_stack_for_vlan_vo import SelectStackForVlanVO
 
         d = dict(src_dict)
         success_devices = cast(list[str], d.pop("successDevices", UNSET))

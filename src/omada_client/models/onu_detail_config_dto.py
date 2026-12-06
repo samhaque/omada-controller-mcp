@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -68,18 +67,10 @@ class OnuDetailConfigDTO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.basic_detail_config_dto import (
-            BasicDetailConfigDTO,
-        )
-        from ..models.capability_detail_config_dto import (
-            CapabilityDetailConfigDTO,
-        )
-        from ..models.optical_link_detail_config_dto import (
-            OpticalLinkDetailConfigDTO,
-        )
-        from ..models.software_detail_config_dto import (
-            SoftwareDetailConfigDTO,
-        )
+        from ..models.basic_detail_config_dto import BasicDetailConfigDTO
+        from ..models.capability_detail_config_dto import CapabilityDetailConfigDTO
+        from ..models.optical_link_detail_config_dto import OpticalLinkDetailConfigDTO
+        from ..models.software_detail_config_dto import SoftwareDetailConfigDTO
 
         d = dict(src_dict)
         _onu_basic_information = d.pop("onuBasicInformation", UNSET)

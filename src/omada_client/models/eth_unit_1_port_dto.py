@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import Any, TypeVar
+from typing import Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..models.eth_unit_1_port_dto_duplex import EthUnit1PortDTODuplex
 from ..models.eth_unit_1_port_dto_duplex_link import EthUnit1PortDTODuplexLink

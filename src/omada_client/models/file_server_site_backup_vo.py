@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 if TYPE_CHECKING:
     from ..models.file_server_open_api_vo import FileServerOpenApiVO
@@ -50,9 +49,7 @@ class FileServerSiteBackupVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.file_server_open_api_vo import (
-            FileServerOpenApiVO,
-        )
+        from ..models.file_server_open_api_vo import FileServerOpenApiVO
 
         d = dict(src_dict)
         server_config = FileServerOpenApiVO.from_dict(d.pop("serverConfig"))

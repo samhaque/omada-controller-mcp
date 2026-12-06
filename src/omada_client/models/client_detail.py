@@ -1,18 +1,17 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
 if TYPE_CHECKING:
     from ..models.auth_info_open_api_vo import AuthInfoOpenApiVO
     from ..models.client_ip_setting import ClientIpSetting
-    from ..models.client_lock_to_ap_setting import ClientLockToApSetting
+    from ..models.client_lock_to_ap_setting_dup import ClientLockToApSettingDup
     from ..models.client_multifrequency_info import ClientMultifrequencyInfo
     from ..models.rate_limit_setting_of_client import RateLimitSettingOfClient
 
@@ -83,7 +82,7 @@ class ClientDetail:
         down_packet (int | Unset): Number of downstream packets.
         up_packet (int | Unset): Number of upstream packets.
         rate_limit (RateLimitSettingOfClient | Unset): RateLimit setting.
-        client_lock_to_ap_setting (ClientLockToApSetting | Unset): Client lock to ap setting.
+        client_lock_to_ap_setting (ClientLockToApSettingDup | Unset): Client lock to ap setting.
         multi_link (list[ClientMultifrequencyInfo] | Unset): (Wireless) Client multifrequency info list.
         unit (int | Unset): Unit ID.
         standard_port (str | Unset): Standard port.
@@ -157,7 +156,7 @@ class ClientDetail:
     down_packet: int | Unset = UNSET
     up_packet: int | Unset = UNSET
     rate_limit: RateLimitSettingOfClient | Unset = UNSET
-    client_lock_to_ap_setting: ClientLockToApSetting | Unset = UNSET
+    client_lock_to_ap_setting: ClientLockToApSettingDup | Unset = UNSET
     multi_link: list[ClientMultifrequencyInfo] | Unset = UNSET
     unit: int | Unset = UNSET
     standard_port: str | Unset = UNSET
@@ -486,15 +485,9 @@ class ClientDetail:
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.auth_info_open_api_vo import AuthInfoOpenApiVO
         from ..models.client_ip_setting import ClientIpSetting
-        from ..models.client_lock_to_ap_setting import (
-            ClientLockToApSetting,
-        )
-        from ..models.client_multifrequency_info import (
-            ClientMultifrequencyInfo,
-        )
-        from ..models.rate_limit_setting_of_client import (
-            RateLimitSettingOfClient,
-        )
+        from ..models.client_lock_to_ap_setting_dup import ClientLockToApSettingDup
+        from ..models.client_multifrequency_info import ClientMultifrequencyInfo
+        from ..models.rate_limit_setting_of_client import RateLimitSettingOfClient
 
         d = dict(src_dict)
         id = d.pop("id", UNSET)
@@ -614,11 +607,11 @@ class ClientDetail:
             rate_limit = RateLimitSettingOfClient.from_dict(_rate_limit)
 
         _client_lock_to_ap_setting = d.pop("clientLockToApSetting", UNSET)
-        client_lock_to_ap_setting: ClientLockToApSetting | Unset
+        client_lock_to_ap_setting: ClientLockToApSettingDup | Unset
         if isinstance(_client_lock_to_ap_setting, Unset):
             client_lock_to_ap_setting = UNSET
         else:
-            client_lock_to_ap_setting = ClientLockToApSetting.from_dict(
+            client_lock_to_ap_setting = ClientLockToApSettingDup.from_dict(
                 _client_lock_to_ap_setting
             )
 

@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -96,9 +95,7 @@ class CciCurrentDetailOpenApiVO:
         from ..models.ap_detail_cci_info_open_api_open_api_vo import (
             ApDetailCciInfoOpenApiOpenApiVO,
         )
-        from ..models.base_ap_info_open_api_vo import (
-            BaseApInfoOpenApiVO,
-        )
+        from ..models.base_ap_info_open_api_vo import BaseApInfoOpenApiVO
 
         d = dict(src_dict)
         _current_high_cci_info_list = d.pop("currentHighCciInfoList", UNSET)

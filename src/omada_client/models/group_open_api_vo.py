@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -161,13 +160,9 @@ class GroupOpenApiVO:
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.domain_open_api_vo import DomainOpenApiVO
-        from ..models.i_pv_6_subnets_open_api_vo import (
-            IPv6SubnetsOpenApiVO,
-        )
+        from ..models.i_pv_6_subnets_open_api_vo import IPv6SubnetsOpenApiVO
         from ..models.ip_subnets_open_api_vo import IPSubnetsOpenApiVO
-        from ..models.mac_address_open_api_vo import (
-            MacAddressOpenApiVO,
-        )
+        from ..models.mac_address_open_api_vo import MacAddressOpenApiVO
         from ..models.port_mask_open_api_vo import PortMaskOpenApiVO
 
         d = dict(src_dict)

@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -71,12 +70,8 @@ class SimQuotaSetting:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.quota_data_setting_open_api_vo import (
-            QuotaDataSettingOpenApiVO,
-        )
-        from ..models.quota_sms_setting_open_api_vo import (
-            QuotaSmsSettingOpenApiVO,
-        )
+        from ..models.quota_data_setting_open_api_vo import QuotaDataSettingOpenApiVO
+        from ..models.quota_sms_setting_open_api_vo import QuotaSmsSettingOpenApiVO
 
         d = dict(src_dict)
         _data_setting = d.pop("dataSetting", UNSET)

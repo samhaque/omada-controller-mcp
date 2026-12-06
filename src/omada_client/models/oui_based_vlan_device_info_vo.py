@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -261,9 +260,7 @@ class OuiBasedVlanDeviceInfoVO:
         from ..models.mlag_msg_vo import MlagMsgVO
         from ..models.osw_device_misc_vo import OswDeviceMiscVO
         from ..models.osw_port_vo import OswPortVO
-        from ..models.osw_stack_port_group_vo import (
-            OswStackPortGroupVO,
-        )
+        from ..models.osw_stack_port_group_vo import OswStackPortGroupVO
         from ..models.stack_msg_vo import StackMsgVO
 
         d = dict(src_dict)

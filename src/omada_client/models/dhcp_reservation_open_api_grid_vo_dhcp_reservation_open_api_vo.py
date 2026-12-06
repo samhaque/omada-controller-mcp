@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -87,9 +86,7 @@ class DhcpReservationOpenApiGridVODhcpReservationOpenApiVO:
         from ..models.dhcp_reservation_open_api_grid_vo_dhcp_reservation_open_api_vo_net_name_to_id_map import (
             DhcpReservationOpenApiGridVODhcpReservationOpenApiVONetNameToIdMap,
         )
-        from ..models.dhcp_reservation_open_api_vo import (
-            DhcpReservationOpenApiVO,
-        )
+        from ..models.dhcp_reservation_open_api_vo import DhcpReservationOpenApiVO
 
         d = dict(src_dict)
         total_rows = d.pop("totalRows", UNSET)

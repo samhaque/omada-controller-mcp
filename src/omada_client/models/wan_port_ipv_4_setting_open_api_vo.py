@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -141,17 +140,13 @@ class WanPortIpv4SettingOpenApiVO:
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.ipv_4_dhcp_open_api_vo import Ipv4DhcpOpenApiVO
-        from ..models.ipv_4_ds_lite_open_api_vo import (
-            Ipv4DsLiteOpenApiVO,
-        )
+        from ..models.ipv_4_ds_lite_open_api_vo import Ipv4DsLiteOpenApiVO
         from ..models.ipv_4_ipoa_open_api_vo import Ipv4IpoaOpenApiVO
         from ..models.ipv_4_map_e_open_api_vo import Ipv4MapEOpenApiVO
         from ..models.ipv_4_pppoa_open_api_vo import Ipv4PppoaOpenApiVO
         from ..models.ipv_4_pppoe_open_api_vo import Ipv4PppoeOpenApiVO
         from ..models.ipv_4_pptp_open_api_vo import Ipv4PptpOpenApiVO
-        from ..models.ipv_4_static_open_api_vo import (
-            Ipv4StaticOpenApiVO,
-        )
+        from ..models.ipv_4_static_open_api_vo import Ipv4StaticOpenApiVO
         from ..models.ipv_4l2_tp_open_api_vo import Ipv4L2TpOpenApiVO
 
         d = dict(src_dict)

@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -228,9 +227,7 @@ class PortalDetailResOpenApiVO:
         from ..models.external_radius_setting_res_open_api_vo import (
             ExternalRadiusSettingResOpenApiVO,
         )
-        from ..models.external_server_portal_setting import (
-            ExternalServerPortalSetting,
-        )
+        from ..models.external_server_portal_setting import ExternalServerPortalSetting
         from ..models.google_o_auth_setting_open_api_vo import (
             GoogleOAuthSettingOpenApiVO,
         )
@@ -240,12 +237,8 @@ class PortalDetailResOpenApiVO:
         from ..models.hotspot_setting import HotspotSetting
         from ..models.ldap_setting import LdapSetting
         from ..models.no_auth_setting import NoAuthSetting
-        from ..models.simple_password_setting import (
-            SimplePasswordSetting,
-        )
-        from ..models.sms_setting_res_open_api_vo import (
-            SmsSettingResOpenApiVO,
-        )
+        from ..models.simple_password_setting import SimplePasswordSetting
+        from ..models.sms_setting_res_open_api_vo import SmsSettingResOpenApiVO
         from ..models.social_login_setting_open_api_vo import (
             SocialLoginSettingOpenApiVO,
         )

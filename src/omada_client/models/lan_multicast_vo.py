@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -157,9 +156,7 @@ class LanMulticastVO:
         from ..models.network_vo import NetworkVO
         from ..models.router_port_vo import RouterPortVO
         from ..models.snoop_config_vo import SnoopConfigVO
-        from ..models.unknown_multicast_config_vo import (
-            UnknownMulticastConfigVO,
-        )
+        from ..models.unknown_multicast_config_vo import UnknownMulticastConfigVO
 
         d = dict(src_dict)
         id = d.pop("id", UNSET)

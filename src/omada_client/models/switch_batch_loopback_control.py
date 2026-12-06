@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -97,9 +96,7 @@ class SwitchBatchLoopbackControl:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.osw_stp_mstp_config_open_api_vo import (
-            OswStpMstpConfigOpenApiVO,
-        )
+        from ..models.osw_stp_mstp_config_open_api_vo import OswStpMstpConfigOpenApiVO
 
         d = dict(src_dict)
         switch_mac_list = cast(list[str], d.pop("switchMacList"))

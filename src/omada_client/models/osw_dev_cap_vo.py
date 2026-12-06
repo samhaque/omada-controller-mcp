@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -663,9 +662,7 @@ class OswDevCapVO:
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.lag_cap_vo import LagCapVO
-        from ..models.osw_dev_cap_vo_stack_port_cap import (
-            OswDevCapVOStackPortCap,
-        )
+        from ..models.osw_dev_cap_vo_stack_port_cap import OswDevCapVOStackPortCap
 
         d = dict(src_dict)
         max_mirror_group = d.pop("maxMirrorGroup", UNSET)

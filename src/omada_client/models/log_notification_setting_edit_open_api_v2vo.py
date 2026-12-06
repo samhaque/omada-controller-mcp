@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -84,15 +83,11 @@ class LogNotificationSettingEditOpenApiV2VO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.log_alert_email_open_api_vo import (
-            LogAlertEmailOpenApiVO,
-        )
+        from ..models.log_alert_email_open_api_vo import LogAlertEmailOpenApiVO
         from ..models.log_notification_edit_open_api_v2vo import (
             LogNotificationEditOpenApiV2VO,
         )
-        from ..models.webhook_config_edit_open_api_vo import (
-            WebhookConfigEditOpenApiVO,
-        )
+        from ..models.webhook_config_edit_open_api_vo import WebhookConfigEditOpenApiVO
 
         d = dict(src_dict)
         _webhook_config = d.pop("webhookConfig", UNSET)

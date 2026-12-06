@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -63,9 +62,7 @@ class BandScanResultOpenApiVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.band_result_open_api_vo import (
-            BandResultOpenApiVO,
-        )
+        from ..models.band_result_open_api_vo import BandResultOpenApiVO
 
         d = dict(src_dict)
         status = d.pop("status", UNSET)

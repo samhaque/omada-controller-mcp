@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -66,9 +65,7 @@ class DeviceCliVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.device_cli_vo_variable_map import (
-            DeviceCliVOVariableMap,
-        )
+        from ..models.device_cli_vo_variable_map import DeviceCliVOVariableMap
 
         d = dict(src_dict)
         _variable_map = d.pop("variableMap", UNSET)

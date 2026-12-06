@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..models.device_response_body_list_single_onu_reboot_response_dto_device_type import (
     DeviceResponseBodyListSingleOnuRebootResponseDTODeviceType,
@@ -71,9 +70,7 @@ class DeviceResponseBodyListSingleOnuRebootResponseDTO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.single_onu_reboot_response_dto import (
-            SingleOnuRebootResponseDTO,
-        )
+        from ..models.single_onu_reboot_response_dto import SingleOnuRebootResponseDTO
 
         d = dict(src_dict)
         _device_type = d.pop("deviceType", UNSET)

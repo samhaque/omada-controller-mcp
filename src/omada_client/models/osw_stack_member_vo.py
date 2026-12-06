@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -385,16 +384,12 @@ class OswStackMemberVO:
         from ..models.osw_stack_member_port_cap_and_status_vo import (
             OswStackMemberPortCapAndStatusVO,
         )
-        from ..models.osw_stack_member_port_vo import (
-            OswStackMemberPortVO,
-        )
+        from ..models.osw_stack_member_port_vo import OswStackMemberPortVO
         from ..models.osw_stack_member_vo_stack_port_cap import (
             OswStackMemberVOStackPortCap,
         )
         from ..models.osw_stack_port_cap_vo import OswStackPortCapVO
-        from ..models.osw_stack_port_group_vo import (
-            OswStackPortGroupVO,
-        )
+        from ..models.osw_stack_port_group_vo import OswStackPortGroupVO
         from ..models.osw_uplink_vo import OswUplinkVO
 
         d = dict(src_dict)

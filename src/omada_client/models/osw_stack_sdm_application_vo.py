@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -56,9 +55,7 @@ class OswStackSdmApplicationVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.osw_stack_member_sdm_vo import (
-            OswStackMemberSdmVO,
-        )
+        from ..models.osw_stack_member_sdm_vo import OswStackMemberSdmVO
 
         d = dict(src_dict)
         cur_tmpl_name = d.pop("curTmplName", UNSET)

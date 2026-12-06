@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -316,39 +315,19 @@ class SsidDetailOpenApiVO:
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.band_steer_open_api_vo import BandSteerOpenApiVO
-        from ..models.hotspot_v2_setting_open_api_vo import (
-            HotspotV2SettingOpenApiVO,
-        )
-        from ..models.rate_limit_setting_open_api_vo import (
-            RateLimitSettingOpenApiVO,
-        )
-        from ..models.ssid_dhcp_option_open_api_vo import (
-            SsidDhcpOptionOpenApiVO,
-        )
+        from ..models.hotspot_v2_setting_open_api_vo import HotspotV2SettingOpenApiVO
+        from ..models.rate_limit_setting_open_api_vo import RateLimitSettingOpenApiVO
+        from ..models.ssid_dhcp_option_open_api_vo import SsidDhcpOptionOpenApiVO
         from ..models.ssid_enterprise_setting_open_api_vo import (
             SsidEnterpriseSettingOpenApiVO,
         )
-        from ..models.ssid_mac_filter_open_api_vo import (
-            SsidMacFilterOpenApiVO,
-        )
-        from ..models.ssid_multi_cast_open_api_vo import (
-            SsidMultiCastOpenApiVO,
-        )
-        from ..models.ssid_ppsk_setting_open_api_vo import (
-            SsidPpskSettingOpenApiVO,
-        )
-        from ..models.ssid_psk_setting_open_api_vo import (
-            SsidPskSettingOpenApiVO,
-        )
-        from ..models.ssid_rate_control_open_api_vo import (
-            SsidRateControlOpenApiVO,
-        )
-        from ..models.ssid_vlan_setting_open_api_vo import (
-            SsidVlanSettingOpenApiVO,
-        )
-        from ..models.ssid_wlan_schedule_open_api_vo import (
-            SsidWlanScheduleOpenApiVO,
-        )
+        from ..models.ssid_mac_filter_open_api_vo import SsidMacFilterOpenApiVO
+        from ..models.ssid_multi_cast_open_api_vo import SsidMultiCastOpenApiVO
+        from ..models.ssid_ppsk_setting_open_api_vo import SsidPpskSettingOpenApiVO
+        from ..models.ssid_psk_setting_open_api_vo import SsidPskSettingOpenApiVO
+        from ..models.ssid_rate_control_open_api_vo import SsidRateControlOpenApiVO
+        from ..models.ssid_vlan_setting_open_api_vo import SsidVlanSettingOpenApiVO
+        from ..models.ssid_wlan_schedule_open_api_vo import SsidWlanScheduleOpenApiVO
 
         d = dict(src_dict)
         ssid_id = d.pop("ssidId", UNSET)

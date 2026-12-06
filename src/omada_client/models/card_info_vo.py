@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -460,26 +459,14 @@ class CardInfoVO:
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.alert_summary_trend_vo import AlertSummaryTrendVO
         from ..models.ap_utilization_vo import ApUtilizationVO
-        from ..models.app_category_traffics_vo import (
-            AppCategoryTrafficsVO,
-        )
-        from ..models.client_association_activities import (
-            ClientAssociationActivities,
-        )
-        from ..models.client_connection_trend import (
-            ClientConnectionTrend,
-        )
+        from ..models.app_category_traffics_vo import AppCategoryTrafficsVO
+        from ..models.client_association_activities import ClientAssociationActivities
+        from ..models.client_connection_trend import ClientConnectionTrend
         from ..models.client_health_trend_vo import ClientHealthTrendVO
-        from ..models.client_statistics_overview import (
-            ClientStatisticsOverview,
-        )
+        from ..models.client_statistics_overview import ClientStatisticsOverview
         from ..models.client_traffic_info import ClientTrafficInfo
-        from ..models.clients_with_on_boarding_times import (
-            ClientsWithOnBoardingTimes,
-        )
-        from ..models.data_rate_distribution_vo import (
-            DataRateDistributionVO,
-        )
+        from ..models.clients_with_on_boarding_times import ClientsWithOnBoardingTimes
+        from ..models.data_rate_distribution_vo import DataRateDistributionVO
         from ..models.device_health_vo import DeviceHealthVO
         from ..models.gateway_summary_vo import GatewaySummaryVO
         from ..models.isp_load_vo import IspLoadVO
@@ -492,36 +479,20 @@ class CardInfoVO:
         from ..models.snr_distribution_vo import SnrDistributionVO
         from ..models.switch_alert_reboot_vo import SwitchAlertRebootVO
         from ..models.switch_utilization_vo import SwitchUtilizationVO
-        from ..models.top_ap_by_conn_failure_vo import (
-            TopApByConnFailureVO,
-        )
-        from ..models.top_ap_by_interference_vo import (
-            TopApByInterferenceVO,
-        )
+        from ..models.top_ap_by_conn_failure_vo import TopApByConnFailureVO
+        from ..models.top_ap_by_interference_vo import TopApByInterferenceVO
         from ..models.top_ap_by_rt_drop_vo import TopApByRtDropVO
-        from ..models.top_ap_by_traffic_and_client_vo import (
-            TopApByTrafficAndClientVO,
-        )
-        from ..models.top_application_by_traffic_vo import (
-            TopApplicationByTrafficVO,
-        )
+        from ..models.top_ap_by_traffic_and_client_vo import TopApByTrafficAndClientVO
+        from ..models.top_application_by_traffic_vo import TopApplicationByTrafficVO
         from ..models.top_ssid_traffic_vo import TopSsidTrafficVO
-        from ..models.top_switch_by_packet_vo import (
-            TopSwitchByPacketVO,
-        )
+        from ..models.top_switch_by_packet_vo import TopSwitchByPacketVO
         from ..models.top_switch_vo import TopSwitchVO
-        from ..models.top_traffic_and_uptime_clients import (
-            TopTrafficAndUptimeClients,
-        )
-        from ..models.traffic_distribution_vo import (
-            TrafficDistributionVO,
-        )
+        from ..models.top_traffic_and_uptime_clients import TopTrafficAndUptimeClients
+        from ..models.traffic_distribution_vo import TrafficDistributionVO
         from ..models.traffic_summary_vo import TrafficSummaryVO
         from ..models.wan_health_trend_vo import WanHealthTrendVO
         from ..models.wifi_health_vo import WifiHealthVO
-        from ..models.wireless_traffic_single_vo import (
-            WirelessTrafficSingleVO,
-        )
+        from ..models.wireless_traffic_single_vo import WirelessTrafficSingleVO
         from ..models.wireless_traffic_vo import WirelessTrafficVO
 
         d = dict(src_dict)

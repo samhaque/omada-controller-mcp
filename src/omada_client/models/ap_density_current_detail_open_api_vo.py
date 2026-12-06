@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -97,12 +96,8 @@ class ApDensityCurrentDetailOpenApiVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.ap_density_info_open_api_vo import (
-            ApDensityInfoOpenApiVO,
-        )
-        from ..models.base_ap_info_open_api_vo import (
-            BaseApInfoOpenApiVO,
-        )
+        from ..models.ap_density_info_open_api_vo import ApDensityInfoOpenApiVO
+        from ..models.base_ap_info_open_api_vo import BaseApInfoOpenApiVO
 
         d = dict(src_dict)
         _current_ap_density_high_info = d.pop("currentApDensityHighInfo", UNSET)

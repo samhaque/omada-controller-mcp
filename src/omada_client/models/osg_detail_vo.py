@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar, cast
+from typing import TYPE_CHECKING, Any, Self, TypeVar, cast
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -1312,16 +1311,10 @@ class OsgDetailVO:
         from ..models.ap_qos_vo import ApQosVO
         from ..models.ap_radio_channel import ApRadioChannel
         from ..models.ap_radio_setting import ApRadioSetting
-        from ..models.ap_radio_traffic_entity import (
-            APRadioTrafficEntity,
-        )
+        from ..models.ap_radio_traffic_entity import APRadioTrafficEntity
         from ..models.ap_rssi_threshold_vo import ApRssiThresholdVO
-        from ..models.device_location_detail_vo import (
-            DeviceLocationDetailVO,
-        )
-        from ..models.device_replace_setting_vo import (
-            DeviceReplaceSettingVO,
-        )
+        from ..models.device_location_detail_vo import DeviceLocationDetailVO
+        from ..models.device_replace_setting_vo import DeviceReplaceSettingVO
         from ..models.exist_site_setting_vo import ExistSiteSettingVO
         from ..models.osg_cap_vo import OsgCapVO
         from ..models.osg_down_link_vo import OsgDownLinkVO
@@ -1330,22 +1323,16 @@ class OsgDetailVO:
         from ..models.osg_lan_stat_vo import OsgLanStatVO
         from ..models.osg_lte_pin_setting_vo import OsgLtePinSettingVO
         from ..models.osg_port_config_vo import OsgPortConfigVO
-        from ..models.osg_port_general_config_vo import (
-            OsgPortGeneralConfigVO,
-        )
+        from ..models.osg_port_general_config_vo import OsgPortGeneralConfigVO
         from ..models.osg_port_poe_vo import OsgPortPoeVO
         from ..models.osg_port_stat_vo import OsgPortStatVO
         from ..models.osg_rps_status_vo import OsgRpsStatusVO
         from ..models.osg_snmp_vo import OsgSnmpVO
-        from ..models.osg_virtual_wan_stat_vo import (
-            OsgVirtualWanStatVO,
-        )
+        from ..models.osg_virtual_wan_stat_vo import OsgVirtualWanStatVO
         from ..models.site_setting_cap_vo import SiteSettingCapVO
         from ..models.ssh_setting_vo import SshSettingVO
         from ..models.ssid_override_vo import SsidOverrideVO
-        from ..models.wireless_router_misc_vo import (
-            WirelessRouterMiscVO,
-        )
+        from ..models.wireless_router_misc_vo import WirelessRouterMiscVO
 
         d = dict(src_dict)
         type_ = d.pop("type", UNSET)

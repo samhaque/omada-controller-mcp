@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -97,15 +96,9 @@ class DnsProxySettingQueryOpenApiVO:
         from ..models.dns_override_setting_open_api_vo import (
             DnsOverrideSettingOpenApiVO,
         )
-        from ..models.dns_sec_setting_open_api_vo import (
-            DnsSecSettingOpenApiVO,
-        )
-        from ..models.doh_setting_open_api_vo import (
-            DohSettingOpenApiVO,
-        )
-        from ..models.dot_setting_open_api_vo import (
-            DotSettingOpenApiVO,
-        )
+        from ..models.dns_sec_setting_open_api_vo import DnsSecSettingOpenApiVO
+        from ..models.doh_setting_open_api_vo import DohSettingOpenApiVO
+        from ..models.dot_setting_open_api_vo import DotSettingOpenApiVO
 
         d = dict(src_dict)
         enable = d.pop("enable", UNSET)

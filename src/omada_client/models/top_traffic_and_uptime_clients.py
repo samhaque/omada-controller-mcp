@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -57,12 +56,8 @@ class TopTrafficAndUptimeClients:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.longest_uptime_client_info import (
-            LongestUptimeClientInfo,
-        )
-        from ..models.top_traffic_client_info import (
-            TopTrafficClientInfo,
-        )
+        from ..models.longest_uptime_client_info import LongestUptimeClientInfo
+        from ..models.top_traffic_client_info import TopTrafficClientInfo
 
         d = dict(src_dict)
         _active_clients = d.pop("activeClients", UNSET)

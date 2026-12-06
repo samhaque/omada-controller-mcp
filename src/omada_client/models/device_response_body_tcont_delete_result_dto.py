@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..models.device_response_body_tcont_delete_result_dto_device_type import (
     DeviceResponseBodyTcontDeleteResultDTODeviceType,
@@ -66,9 +65,7 @@ class DeviceResponseBodyTcontDeleteResultDTO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.tcont_delete_result_dto import (
-            TcontDeleteResultDTO,
-        )
+        from ..models.tcont_delete_result_dto import TcontDeleteResultDTO
 
         d = dict(src_dict)
         _device_type = d.pop("deviceType", UNSET)

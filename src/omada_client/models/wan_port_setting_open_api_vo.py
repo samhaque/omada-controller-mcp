@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -80,18 +79,14 @@ class WanPortSettingOpenApiVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.wan_port_dsl_setting_open_api_vo import (
-            WanPortDslSettingOpenApiVO,
-        )
+        from ..models.wan_port_dsl_setting_open_api_vo import WanPortDslSettingOpenApiVO
         from ..models.wan_port_ipv_4_setting_open_api_vo import (
             WanPortIpv4SettingOpenApiVO,
         )
         from ..models.wan_port_ipv_6_setting_open_api_vo import (
             WanPortIpv6SettingOpenApiVO,
         )
-        from ..models.wan_port_mac_setting_open_api_vo import (
-            WanPortMacSettingOpenApiVO,
-        )
+        from ..models.wan_port_mac_setting_open_api_vo import WanPortMacSettingOpenApiVO
 
         d = dict(src_dict)
         port_id = d.pop("portId")

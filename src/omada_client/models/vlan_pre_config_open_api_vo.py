@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -88,18 +87,10 @@ class VlanPreConfigOpenApiVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.lan_network_query_open_api_v3vo import (
-            LanNetworkQueryOpenApiV3VO,
-        )
-        from ..models.select_device_for_vlan_vo import (
-            SelectDeviceForVlanVO,
-        )
-        from ..models.select_port_binding_brief_vo import (
-            SelectPortBindingBriefVO,
-        )
-        from ..models.select_stack_for_vlan_vo import (
-            SelectStackForVlanVO,
-        )
+        from ..models.lan_network_query_open_api_v3vo import LanNetworkQueryOpenApiV3VO
+        from ..models.select_device_for_vlan_vo import SelectDeviceForVlanVO
+        from ..models.select_port_binding_brief_vo import SelectPortBindingBriefVO
+        from ..models.select_stack_for_vlan_vo import SelectStackForVlanVO
 
         d = dict(src_dict)
         _lan_network = d.pop("lanNetwork", UNSET)

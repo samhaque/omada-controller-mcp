@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -129,9 +128,7 @@ class OswStatPortVO:
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.osw_stand_port_vo import OswStandPortVO
         from ..models.osw_stat_down_link_vo import OswStatDownLinkVO
-        from ..models.osw_stat_port_status_vo import (
-            OswStatPortStatusVO,
-        )
+        from ..models.osw_stat_port_status_vo import OswStatPortStatusVO
 
         d = dict(src_dict)
         port = d.pop("port", UNSET)

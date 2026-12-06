@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -70,12 +69,8 @@ class SiteSubHealthScoreVO:
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
         from ..models.anomaly_state_vo import AnomalyStateVO
-        from ..models.health_statistics_score_vo import (
-            HealthStatisticsScoreVO,
-        )
-        from ..models.site_device_sub_health_score_vo import (
-            SiteDeviceSubHealthScoreVO,
-        )
+        from ..models.health_statistics_score_vo import HealthStatisticsScoreVO
+        from ..models.site_device_sub_health_score_vo import SiteDeviceSubHealthScoreVO
         from ..models.wan_health_list_vo import WanHealthListVO
 
         d = dict(src_dict)

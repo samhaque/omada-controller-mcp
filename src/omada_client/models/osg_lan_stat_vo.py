@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING, Any, TypeVar
+from typing import TYPE_CHECKING, Any, Self, TypeVar
 
 from attrs import define as _attrs_define
 from attrs import field as _attrs_field
-from typing_extensions import Self
 
 from ..types import UNSET, Unset
 
@@ -77,9 +76,7 @@ class OsgLanStatVO:
 
     @classmethod
     def from_dict(cls, src_dict: Mapping[str, Any]) -> Self:
-        from ..models.osg_lan_port_ipv_6_config_vo import (
-            OsgLanPortIpv6ConfigVO,
-        )
+        from ..models.osg_lan_port_ipv_6_config_vo import OsgLanPortIpv6ConfigVO
 
         d = dict(src_dict)
         lan_name = d.pop("lanName", UNSET)

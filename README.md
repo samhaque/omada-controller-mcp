@@ -16,8 +16,8 @@ flowchart LR
 
     subgraph MCP["📦 omada-controller-mcp"]
         direction TB
-        Server["⚡ FastMCP Server<br/>9 meta-tools"]
-        Catalog["📖 Operation Catalog<br/>search, schema, dispatch"]
+        Server["⚡ FastMCP Server<br/>8 meta-tools, +1 write tool on opt-in"]
+        Catalog["📖 Operation Catalog<br/>search, schema, read/write split, dispatch"]
         Auth["🔐 OmadaSession<br/>client-credentials + cache"]
         Server --> Catalog
         Server --> Auth
@@ -52,8 +52,8 @@ sequenceDiagram
     Cat-->>Srv: parameters + body schema
     Srv-->>Agent: schema
 
-    note over Agent,Ctl: 3 . call
-    Agent->>Srv: call_operation("rebootDevice", path_params, body)
+    note over Agent,Ctl: 3 . call (rebootDevice is a write, so it needs OMADA_MCP_ALLOW_WRITES=true)
+    Agent->>Srv: call_write_operation("rebootDevice", path_params, body)
     Srv->>Ctl: POST /openapi/v1/{omadacId}/.../reboot
     Ctl-->>Srv: {errorCode: 0, result}
     Srv-->>Agent: result
@@ -73,6 +73,8 @@ docker run -d -p 8000:8000 \
   -e OMADA_MCP_AUTH_TOKEN=$(openssl rand -hex 32) \
   samhaq/omada-controller-mcp:latest
 ```
+
+This runs read-only. To let the agent change the network, add `-e OMADA_MCP_ALLOW_WRITES=true` (see [Read-only by default](#read-only-by-default)). Upgrading from 0.1.x? See [Upgrading to 0.2.0](#upgrading-to-020).
 
 Then connect from Claude Code:
 
@@ -152,7 +154,9 @@ Details for every change are in [CHANGELOG.md](CHANGELOG.md), and the reasoning 
 | `src/omada_auth/auth.py` | `OmadaSession`: token fetch/cache, authenticated requests |
 | `src/omada_client/` | Generated SDK, for direct Python use outside MCP. Don't hand-edit |
 | `openapi/controller-spec.json` | Bundled spec, fallback only |
+| `openapi/generator-config.yml` | SDK generator settings (renames two schemas whose names differ only by case) |
 | `scripts/` | Regenerate the SDK, build the Docker deployment venv |
+| `tests/` | Offline tests: server guards, catalog, auth, SDK imports. No live controller needed |
 | `docs/SECURITY.md` | Trust model, zero-trust controls, credential handling |
 
 ## Security
@@ -179,10 +183,12 @@ curl -sk "https://your-controller.local:8043/v3/api-docs/00%20All" -o openapi/co
 ./scripts/regenerate.sh
 ```
 
-The MCP server doesn't need this, it re-derives its catalog from the live spec every startup. Regeneration is only for the typed `omada_client` SDK.
+The MCP server doesn't need this, it re-derives its catalog from the live spec every startup. Regeneration is only for the typed `omada_client` SDK. The script pins the generator version, generates into a temp directory first and swaps it in only on success, and `tests/test_sdk.py` fails if any generated module stops importing. The generated client uses `httpx2`, which is a declared dependency.
 
 ## Tests
 
 ```bash
 uv run pytest
 ```
+
+No controller is needed: the tests use a fake session and an in-memory server.
